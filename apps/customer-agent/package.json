@@ -1,0 +1,12 @@
+{
+  "name": "@autosre/customer-agent",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AutoSRE Customer Infrastructure Agent",
+  "scripts": {
+    "dev": "echo \"Phase pending: customer-agent dev\"",
+    "build": "echo \"Phase pending: customer-agent build\"",
+    "lint": "echo \"Phase pending: customer-agent lint\"",
+    "typecheck": "echo \"Phase pending: customer-agent typecheck\""
+  }
+}

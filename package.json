@@ -1,0 +1,17 @@
+{
+  "name": "autosre-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AutoSRE — AI-Powered Autonomous Incident Investigation and Verified Recovery System",
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "build": "echo \"Phased implementation pending: build not yet configured\"",
+    "lint": "echo \"Phased implementation pending: lint not yet configured\"",
+    "typecheck": "echo \"Phased implementation pending: typecheck not yet configured\"",
+    "test": "echo \"Phased implementation pending: test not yet configured\""
+  }
+}

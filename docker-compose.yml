@@ -1,0 +1,41 @@
+# Local Development Infrastructure & Service Topology Placeholder
+# Implementation of service containers will be enabled in subsequent phases.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: autosre-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-autosre}
+      POSTGRES_USER: ${POSTGRES_USER:-autosre_dev}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-replace_with_local_dev_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: autosre-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  temporal:
+    image: temporalio/auto-setup:1.25
+    container_name: autosre-temporal
+    environment:
+      - DB=postgres12
+      - DB_PORT=5432
+      - POSTGRES_USER=${POSTGRES_USER:-autosre_dev}
+      - POSTGRES_PWD=${POSTGRES_PASSWORD:-replace_with_local_dev_password}
+      - POSTGRES_SEEDS=postgres
+    ports:
+      - "7233:7233"
+    depends_on:
+      - postgres
+
+volumes:
+  postgres_data:
+  redis_data:

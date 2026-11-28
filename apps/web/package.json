@@ -1,0 +1,12 @@
+{
+  "name": "@autosre/web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AutoSRE SaaS Web Dashboard",
+  "scripts": {
+    "dev": "echo \"Phase pending: web dev server\"",
+    "build": "echo \"Phase pending: web build\"",
+    "lint": "echo \"Phase pending: web lint\"",
+    "typecheck": "echo \"Phase pending: web typecheck\""
+  }
+}

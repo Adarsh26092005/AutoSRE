@@ -1,0 +1,10 @@
+{
+  "name": "@autosre/database",
+  "version": "0.0.0",
+  "private": true,
+  "description": "PostgreSQL database client and schema boundary for AutoSRE",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "echo \"Phase pending: database typecheck\""
+  }
+}

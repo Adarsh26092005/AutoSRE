@@ -1,0 +1,12 @@
+{
+  "name": "@autosre/control-plane-api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AutoSRE Control Plane API & Agent Gateway",
+  "scripts": {
+    "dev": "echo \"Phase pending: control-plane-api dev server\"",
+    "build": "echo \"Phase pending: control-plane-api build\"",
+    "lint": "echo \"Phase pending: control-plane-api lint\"",
+    "typecheck": "echo \"Phase pending: control-plane-api typecheck\""
+  }
+}

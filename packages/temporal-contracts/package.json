@@ -1,0 +1,10 @@
+{
+  "name": "@autosre/temporal-contracts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared Temporal workflow and activity contracts for AutoSRE",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "echo \"Phase pending: temporal-contracts typecheck\""
+  }
+}

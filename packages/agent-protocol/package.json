@@ -1,0 +1,10 @@
+{
+  "name": "@autosre/agent-protocol",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Secure communication protocol schemas between Control Plane and Customer Agent",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "echo \"Phase pending: agent-protocol typecheck\""
+  }
+}

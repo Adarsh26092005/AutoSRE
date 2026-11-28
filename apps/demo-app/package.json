@@ -1,0 +1,12 @@
+{
+  "name": "@autosre/demo-app",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AutoSRE Reference Demo Application for Incident Simulation",
+  "scripts": {
+    "dev": "echo \"Phase pending: demo-app dev\"",
+    "build": "echo \"Phase pending: demo-app build\"",
+    "lint": "echo \"Phase pending: demo-app lint\"",
+    "typecheck": "echo \"Phase pending: demo-app typecheck\""
+  }
+}

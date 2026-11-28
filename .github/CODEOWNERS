@@ -1,0 +1,17 @@
+# Default ownership for AutoSRE monorepo
+*                           @autosre/platform-team
+
+/apps/web/                  @autosre/frontend-team
+/apps/control-plane-api/    @autosre/backend-team
+/apps/workflow-worker/      @autosre/backend-team
+/apps/ai-service/           @autosre/ai-team
+/apps/customer-agent/       @autosre/agent-team
+/apps/sandbox-controller/   @autosre/security-team
+/apps/demo-app/             @autosre/reliability-team
+
+/packages/                  @autosre/platform-team
+/infrastructure/            @autosre/infra-team
+/security/                  @autosre/security-team
+/ai-evaluation/             @autosre/ai-team
+/reliability/               @autosre/reliability-team
+/operations/                @autosre/sre-team
