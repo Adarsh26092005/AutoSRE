@@ -9,3 +9,4 @@ Day-2 operational runbooks, on-call procedures, and observability assets.
 - `observability/dashboards/` — Grafana/observability dashboard definitions
 - `observability/alerts/` — Alerting rules for platform health
 - `incident-response/` — Internal incident management procedures
+- `disaster-recovery/` — DR runbooks, failover procedures, restore testing, and RTO/RPO targets

@@ -6,7 +6,7 @@ Multi-tenant SaaS frontend for AutoSRE.
 
 - Incident list, timeline, and live investigation status views
 - Root-cause analysis & repair plan visualization
-- Human-in-the-loop remediation approval workflows
+- Human-in-the-loop remediation approval workflows (`src/features/approvals/`)
 - Customer integration configuration and audit log explorer
 
 ## Deployment Boundary

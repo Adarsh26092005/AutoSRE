@@ -86,6 +86,11 @@ AutoSRE/
 │   │   │   ├── app/
 │   │   │   ├── components/
 │   │   │   ├── features/
+│   │   │   │   ├── approvals/
+│   │   │   │   │   ├── components/
+│   │   │   │   │   ├── hooks/
+│   │   │   │   │   ├── services/
+│   │   │   │   │   └── types/
 │   │   │   │   ├── audit-logs/
 │   │   │   │   ├── incidents/
 │   │   │   │   ├── integrations/
@@ -139,6 +144,12 @@ AutoSRE/
 │   │   │       ├── api/
 │   │   │       ├── config/
 │   │   │       ├── graphs/
+│   │   │       ├── model_gateway/
+│   │   │       │   ├── cost-tracking/
+│   │   │       │   ├── fallback/
+│   │   │       │   ├── providers/
+│   │   │       │   ├── rate-limits/
+│   │   │       │   └── routing/
 │   │   │       ├── nodes/
 │   │   │       │   ├── log_analysis/
 │   │   │       │   ├── metrics_correlation/
@@ -147,6 +158,10 @@ AutoSRE/
 │   │   │       │   ├── triage/
 │   │   │       │   └── verification_planner/
 │   │   │       ├── prompts/
+│   │   │       ├── redaction/
+│   │   │       │   ├── pii/
+│   │   │       │   ├── policies/
+│   │   │       │   └── secrets/
 │   │   │       ├── schemas/
 │   │   │       └── tools/
 │   │   ├── tests/
@@ -204,6 +219,10 @@ AutoSRE/
 │   ├── ui/src/
 │   └── README.md
 ├── infrastructure/
+│   ├── backups/
+│   │   ├── object-storage/
+│   │   ├── postgres/
+│   │   └── temporal/
 │   ├── helm/customer-agent/
 │   ├── kubernetes/
 │   │   ├── base/
@@ -224,6 +243,11 @@ AutoSRE/
 │   │   ├── agent-rbac/
 │   │   ├── opa/
 │   │   └── sandbox/
+│   ├── privacy/
+│   │   ├── data-residency/
+│   │   ├── data-retention/
+│   │   ├── pii-redaction/
+│   │   └── secret-redaction/
 │   ├── secrets-management/
 │   ├── threat-models/
 │   └── README.md
@@ -248,6 +272,11 @@ AutoSRE/
 │   ├── slos/
 │   └── README.md
 ├── operations/
+│   ├── disaster-recovery/
+│   │   ├── failover/
+│   │   ├── restore-testing/
+│   │   ├── rto-rpo/
+│   │   └── runbooks/
 │   ├── incident-response/
 │   ├── observability/
 │   │   ├── alerts/

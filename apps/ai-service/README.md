@@ -9,6 +9,8 @@ Python service responsible for autonomous incident investigation and repair plan
 - Root-cause hypothesis generation and evidence synthesis
 - Repair plan and verification plan generation
 - Structured graph/node orchestration and prompt management
+- Model gateway routing, rate-limiting, cost tracking, and fallback handling (`model_gateway/`)
+- Telemetry PII and secret redaction prior to model invocation (`redaction/`)
 
 ## Deployment Boundary
 

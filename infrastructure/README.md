@@ -10,3 +10,4 @@ Infrastructure-as-Code (IaC), Kubernetes manifests, Helm charts, and stateful se
 - `temporal/` — Temporal server and namespace configuration
 - `postgres/` — PostgreSQL deployment and operational configuration
 - `redis/` — Redis cache configuration
+- `backups/` — Backup configurations and snapshots for PostgreSQL, Temporal, and object storage
