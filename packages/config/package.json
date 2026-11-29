@@ -5,6 +5,7 @@
   "description": "Shared configuration schemas and base tooling configs for AutoSRE",
   "main": "src/index.ts",
   "scripts": {
-    "typecheck": "echo \"Phase pending: config typecheck\""
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/config tests'); process.exit(1)\""
   }
 }

@@ -1,0 +1,136 @@
+.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--color-nav-bg);
+  color: var(--color-nav-text);
+  border-right: 1px solid var(--color-nav-border);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.brand {
+  height: var(--topbar-height);
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-nav-border);
+}
+
+.brandLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brandMark {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandName {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.brandSub {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-nav-text-muted);
+}
+
+.closeButton {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--color-nav-text);
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sectionTitle {
+  padding: 0 10px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-nav-text-muted);
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-nav-text);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.navLink:hover {
+  background-color: var(--color-nav-surface);
+  color: var(--color-nav-text-active);
+}
+
+.navLinkActive {
+  background-color: var(--color-nav-surface);
+  color: var(--color-nav-text-active);
+  box-shadow: inset 2px 0 0 var(--color-primary);
+}
+
+.footer {
+  padding: 14px 16px;
+  border-top: 1px solid var(--color-nav-border);
+  font-size: 11px;
+  color: var(--color-nav-text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footerLabel {
+  color: var(--color-nav-text);
+  font-weight: 500;
+}
+
+@media (max-width: 960px) {
+  .closeButton {
+    display: inline-flex;
+  }
+}

@@ -4,9 +4,10 @@
   "private": true,
   "description": "AutoSRE Control Plane API & Agent Gateway",
   "scripts": {
-    "dev": "echo \"Phase pending: control-plane-api dev server\"",
-    "build": "echo \"Phase pending: control-plane-api build\"",
-    "lint": "echo \"Phase pending: control-plane-api lint\"",
-    "typecheck": "echo \"Phase pending: control-plane-api typecheck\""
+    "dev": "node -e \"console.error('Not implemented: @autosre/control-plane-api dev server'); process.exit(1)\"",
+    "build": "node -e \"console.error('Not implemented: @autosre/control-plane-api build'); process.exit(1)\"",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/control-plane-api tests'); process.exit(1)\""
   }
 }

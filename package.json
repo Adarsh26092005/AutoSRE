@@ -9,9 +9,19 @@
     "pnpm": ">=9.0.0"
   },
   "scripts": {
-    "build": "echo \"Phased implementation pending: build not yet configured\"",
-    "lint": "echo \"Phased implementation pending: lint not yet configured\"",
-    "typecheck": "echo \"Phased implementation pending: typecheck not yet configured\"",
-    "test": "echo \"Phased implementation pending: test not yet configured\""
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "corepack pnpm -r typecheck",
+    "test": "corepack pnpm -r test",
+    "validate:workspace": "node scripts/ci/validate-workspace.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "prettier": "3.10.1",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.74.0"
   }
 }

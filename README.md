@@ -10,15 +10,15 @@ AutoSRE is an enterprise SaaS platform for autonomous incident investigation, ro
 
 ## Major Architectural Components
 
-| Component | Location | Responsibility |
-| --- | --- | --- |
-| **Web Dashboard** | `apps/web` | Multi-tenant SaaS UI for incident timelines, investigation graphs, approvals, and audit logs. |
-| **Control Plane API** | `apps/control-plane-api` | Core SaaS API, tenant & auth management, webhook ingestion, approvals, and customer agent gateway. |
-| **Workflow Worker** | `apps/workflow-worker` | Temporal workers executing durable incident lifecycle, investigation, remediation, and verification workflows. |
-| **AI Service** | `apps/ai-service` | Python service for triage, log/metric correlation, root-cause synthesis, repair planning, and verification planning. |
-| **Customer Agent** | `apps/customer-agent` | Lightweight agent deployed inside customer infrastructure for secure outbound connectivity and policy-enforced read/remediation connectors. |
-| **Sandbox Controller** | `apps/sandbox-controller` | Isolated execution controller for reproducing incidents, running tests, and verifying patches safely. |
-| **Demo App** | `apps/demo-app` | Reference target service for end-to-end incident simulation and verification testing. |
+| Component              | Location                  | Responsibility                                                                                                                              |
+| ---------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Web Dashboard**      | `apps/web`                | Multi-tenant SaaS UI for incident timelines, investigation graphs, approvals, and audit logs.                                               |
+| **Control Plane API**  | `apps/control-plane-api`  | Core SaaS API, tenant & auth management, webhook ingestion, approvals, and customer agent gateway.                                          |
+| **Workflow Worker**    | `apps/workflow-worker`    | Temporal workers executing durable incident lifecycle, investigation, remediation, and verification workflows.                              |
+| **AI Service**         | `apps/ai-service`         | Python service for triage, log/metric correlation, root-cause synthesis, repair planning, and verification planning.                        |
+| **Customer Agent**     | `apps/customer-agent`     | Lightweight agent deployed inside customer infrastructure for secure outbound connectivity and policy-enforced read/remediation connectors. |
+| **Sandbox Controller** | `apps/sandbox-controller` | Isolated execution controller for reproducing incidents, running tests, and verifying patches safely.                                       |
+| **Demo App**           | `apps/demo-app`           | Reference target service for end-to-end incident simulation and verification testing.                                                       |
 
 ## Intended Technology Stack
 
@@ -33,6 +33,31 @@ AutoSRE is an enterprise SaaS platform for autonomous incident investigation, ro
 
 ## Phased Implementation
 
-This repository is currently initialized with the complete monorepo structure and architectural boundaries only. Feature implementation, dependency installation, database schemas, and service integrations will be delivered incrementally in subsequent phases.
+This repository is currently in **Phase 1 (Monorepo Workspace Foundation)**. Feature implementation, database schemas, and service integrations will be delivered incrementally in subsequent phases.
+
+## Workspace Setup & Developer Commands
+
+### Prerequisites
+
+- **Node.js** `>= 20.0.0`
+- **pnpm** `9.0.0` (managed via `corepack`: `corepack enable` or `corepack pnpm ...`)
+- **Python** `>= 3.11` (for `apps/ai-service`)
+
+### Install Workspace Dependencies
+
+```bash
+corepack pnpm install
+```
+
+### Available Root Scripts
+
+| Command                            | Description                                                                                |
+| ---------------------------------- | ------------------------------------------------------------------------------------------ |
+| `corepack pnpm validate:workspace` | Verifies required workspace directories, manifests, and `tsconfig.base.json` inheritance.  |
+| `corepack pnpm lint`               | Runs ESLint across the monorepo.                                                           |
+| `corepack pnpm format`             | Formats files with Prettier.                                                               |
+| `corepack pnpm format:check`       | Checks formatting without modifying files.                                                 |
+| `corepack pnpm typecheck`          | Runs `tsc --noEmit` across workspace packages (fails until TypeScript source files exist). |
+| `corepack pnpm test`               | Runs tests across workspace packages (fails until tests are implemented).                  |
 
 See [docs/architecture/PROJECT_STRUCTURE.md](docs/architecture/PROJECT_STRUCTURE.md) for the full directory tree and service communication architecture.

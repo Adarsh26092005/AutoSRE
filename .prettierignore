@@ -1,0 +1,11 @@
+node_modules/
+pnpm-lock.yaml
+dist/
+build/
+.next/
+out/
+coverage/
+.venv/
+__pycache__/
+.terraform/
+*.tsbuildinfo

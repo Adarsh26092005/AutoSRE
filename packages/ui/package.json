@@ -5,6 +5,7 @@
   "description": "Shared React UI component library for AutoSRE",
   "main": "src/index.ts",
   "scripts": {
-    "typecheck": "echo \"Phase pending: ui typecheck\""
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/ui tests'); process.exit(1)\""
   }
 }

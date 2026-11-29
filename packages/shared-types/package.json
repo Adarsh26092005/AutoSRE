@@ -5,6 +5,7 @@
   "description": "Shared TypeScript domain types and DTOs for AutoSRE",
   "main": "src/index.ts",
   "scripts": {
-    "typecheck": "echo \"Phase pending: shared-types typecheck\""
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/shared-types tests'); process.exit(1)\""
   }
 }

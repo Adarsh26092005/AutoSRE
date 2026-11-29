@@ -8,42 +8,49 @@ This document defines the canonical monorepo layout, service responsibilities, d
 
 AutoSRE enforces a strict separation across three execution planes:
 
-| Execution Plane | Components | Purpose |
-| --- | --- | --- |
-| **Cloud-Side (AutoSRE SaaS Control Plane)** | `apps/web`, `apps/control-plane-api`, `apps/workflow-worker`, `apps/ai-service`, PostgreSQL, Redis, Temporal | Multi-tenant SaaS UI, API gateway, durable workflow orchestration, AI investigation/repair planning, and persistent state. |
-| **Customer Infrastructure** | `apps/customer-agent` | Deployed inside the customer's VPC/Kubernetes cluster; initiates outbound-only authenticated connections to the Control Plane and enforces local read/write policies. |
-| **Isolated Sandbox** | `apps/sandbox-controller` | Executes untrusted code, incident reproduction, test suites, and patch verification inside ephemeral, network-restricted containers. |
-| **Target / Simulation** | `apps/demo-app` | Reference microservice for controlled fault injection and end-to-end verification (never part of customer production). |
+| Execution Plane                             | Components                                                                                                   | Purpose                                                                                                                                                               |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Cloud-Side (AutoSRE SaaS Control Plane)** | `apps/web`, `apps/control-plane-api`, `apps/workflow-worker`, `apps/ai-service`, PostgreSQL, Redis, Temporal | Multi-tenant SaaS UI, API gateway, durable workflow orchestration, AI investigation/repair planning, and persistent state.                                            |
+| **Customer Infrastructure**                 | `apps/customer-agent`                                                                                        | Deployed inside the customer's VPC/Kubernetes cluster; initiates outbound-only authenticated connections to the Control Plane and enforces local read/write policies. |
+| **Isolated Sandbox**                        | `apps/sandbox-controller`                                                                                    | Executes untrusted code, incident reproduction, test suites, and patch verification inside ephemeral, network-restricted containers.                                  |
+| **Target / Simulation**                     | `apps/demo-app`                                                                                              | Reference microservice for controlled fault injection and end-to-end verification (never part of customer production).                                                |
 
 ---
 
 ## 2. Responsibility of Every Major Application
 
 ### `apps/web` (`@autosre/web`)
+
 - **Plane:** Cloud-side
 - **Responsibility:** Next.js / React SaaS dashboard for viewing incidents, live investigation graphs, root-cause evidence, repair plans, human-in-the-loop approvals, integrations, and audit logs.
 
 ### `apps/control-plane-api` (`@autosre/control-plane-api`)
+
 - **Plane:** Cloud-side
 - **Responsibility:** Core SaaS API, authentication/RBAC, multi-tenant isolation, alert/webhook ingestion, PostgreSQL persistence, Redis caching, approval management, audit logging, and the Agent Gateway for `apps/customer-agent`.
 
 ### `apps/workflow-worker` (`@autosre/workflow-worker`)
+
 - **Plane:** Cloud-side
 - **Responsibility:** Temporal workers executing durable incident lifecycle, investigation, remediation, and verification workflows. Coordinates activities across `apps/ai-service`, `apps/sandbox-controller`, `apps/control-plane-api`, and `apps/customer-agent` (via Control Plane).
 
 ### `apps/ai-service` (`autosre-ai-service`)
+
 - **Plane:** Cloud-side
 - **Responsibility:** Python AI service handling incident triage, log analysis, metrics correlation, root-cause synthesis, repair planning, and verification planning.
 
 ### `apps/customer-agent` (`@autosre/customer-agent`)
+
 - **Plane:** Customer infrastructure
 - **Responsibility:** Lightweight agent running inside customer environments. Establishes an outbound-only authenticated tunnel to `apps/control-plane-api`, enforces local RBAC and policy rules, queries telemetry/SCM connectors (Kubernetes, Prometheus, Logs, Git), and executes approved remediation actions.
 
 ### `apps/sandbox-controller` (`@autosre/sandbox-controller`)
+
 - **Plane:** Isolated sandbox
 - **Responsibility:** Provisions ephemeral, network-isolated container environments to reproduce incidents, apply candidate patches, run verification test suites, and clean up all state afterward.
 
 ### `apps/demo-app` (`@autosre/demo-app`)
+
 - **Plane:** Simulation / Test
 - **Responsibility:** Sample target service with fault-injection hooks for end-to-end testing of AutoSRE investigation and verified recovery.
 

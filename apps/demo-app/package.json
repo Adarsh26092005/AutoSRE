@@ -4,9 +4,10 @@
   "private": true,
   "description": "AutoSRE Reference Demo Application for Incident Simulation",
   "scripts": {
-    "dev": "echo \"Phase pending: demo-app dev\"",
-    "build": "echo \"Phase pending: demo-app build\"",
-    "lint": "echo \"Phase pending: demo-app lint\"",
-    "typecheck": "echo \"Phase pending: demo-app typecheck\""
+    "dev": "node -e \"console.error('Not implemented: @autosre/demo-app dev'); process.exit(1)\"",
+    "build": "node -e \"console.error('Not implemented: @autosre/demo-app build'); process.exit(1)\"",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/demo-app tests'); process.exit(1)\""
   }
 }

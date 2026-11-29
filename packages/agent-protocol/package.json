@@ -5,6 +5,7 @@
   "description": "Secure communication protocol schemas between Control Plane and Customer Agent",
   "main": "src/index.ts",
   "scripts": {
-    "typecheck": "echo \"Phase pending: agent-protocol typecheck\""
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/agent-protocol tests'); process.exit(1)\""
   }
 }

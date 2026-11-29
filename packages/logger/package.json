@@ -5,6 +5,7 @@
   "description": "Structured logging and tracing utilities for AutoSRE",
   "main": "src/index.ts",
   "scripts": {
-    "typecheck": "echo \"Phase pending: logger typecheck\""
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/logger tests'); process.exit(1)\""
   }
 }

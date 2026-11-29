@@ -4,9 +4,10 @@
   "private": true,
   "description": "AutoSRE Isolated Sandbox Execution Controller",
   "scripts": {
-    "dev": "echo \"Phase pending: sandbox-controller dev\"",
-    "build": "echo \"Phase pending: sandbox-controller build\"",
-    "lint": "echo \"Phase pending: sandbox-controller lint\"",
-    "typecheck": "echo \"Phase pending: sandbox-controller typecheck\""
+    "dev": "node -e \"console.error('Not implemented: @autosre/sandbox-controller dev'); process.exit(1)\"",
+    "build": "node -e \"console.error('Not implemented: @autosre/sandbox-controller build'); process.exit(1)\"",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/sandbox-controller tests'); process.exit(1)\""
   }
 }

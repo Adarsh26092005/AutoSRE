@@ -4,9 +4,10 @@
   "private": true,
   "description": "AutoSRE Temporal Workflow & Activity Worker",
   "scripts": {
-    "dev": "echo \"Phase pending: workflow-worker dev\"",
-    "build": "echo \"Phase pending: workflow-worker build\"",
-    "lint": "echo \"Phase pending: workflow-worker lint\"",
-    "typecheck": "echo \"Phase pending: workflow-worker typecheck\""
+    "dev": "node -e \"console.error('Not implemented: @autosre/workflow-worker dev'); process.exit(1)\"",
+    "build": "node -e \"console.error('Not implemented: @autosre/workflow-worker build'); process.exit(1)\"",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/workflow-worker tests'); process.exit(1)\""
   }
 }

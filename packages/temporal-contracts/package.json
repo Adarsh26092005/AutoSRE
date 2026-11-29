@@ -5,6 +5,7 @@
   "description": "Shared Temporal workflow and activity contracts for AutoSRE",
   "main": "src/index.ts",
   "scripts": {
-    "typecheck": "echo \"Phase pending: temporal-contracts typecheck\""
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"console.error('Not implemented: @autosre/temporal-contracts tests'); process.exit(1)\""
   }
 }
